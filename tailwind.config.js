@@ -1,0 +1,97 @@
+/** @type {import('tailwindcss').Config} */
+
+export default {
+  darkMode: "class",
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    container: {
+      center: true,
+    },
+    extend: {
+      colors: {
+        bronze: {
+          50: '#FDF6E3',
+          100: '#FAEBD7',
+          200: '#F5DEB3',
+          300: '#DEB887',
+          400: '#D2B48C',
+          500: '#CD853F',
+          600: '#B8860B',
+          700: '#8B5A2B',
+          800: '#6B4423',
+          900: '#4A2C17',
+          950: '#2D1F14',
+        },
+        gold: {
+          50: '#FFFBEB',
+          100: '#FEF3C7',
+          200: '#FDE68A',
+          300: '#FDD835',
+          400: '#FFD700',
+          500: '#FFC107',
+          600: '#FFA000',
+          700: '#FF8F00',
+          800: '#FF6F00',
+          900: '#E65100',
+        },
+        jade: {
+          50: '#E8F5E9',
+          100: '#C8E6C9',
+          200: '#A5D6A7',
+          300: '#81C784',
+          400: '#66BB6A',
+          500: '#4CAF50',
+          600: '#43A047',
+          700: '#388E3C',
+          800: '#2E7D32',
+          900: '#1B5E20',
+        },
+        cinnabar: {
+          50: '#FFEBEE',
+          100: '#FFCDD2',
+          200: '#EF9A9A',
+          300: '#E57373',
+          400: '#EF5350',
+          500: '#F44336',
+          600: '#E53935',
+          700: '#D32F2F',
+          800: '#C62828',
+          900: '#B71C1C',
+        },
+        ink: {
+          50: '#F5F5F5',
+          100: '#EEEEEE',
+          200: '#E0E0E0',
+          300: '#BDBDBD',
+          400: '#9E9E9E',
+          500: '#757575',
+          600: '#616161',
+          700: '#424242',
+          800: '#212121',
+          900: '#1A120B',
+          950: '#0F0A07',
+        },
+      },
+      fontFamily: {
+        song: ['SimSun', 'STSong', 'serif'],
+        kai: ['KaiTi', 'STKaiti', 'serif'],
+      },
+      boxShadow: {
+        'gold-glow': '0 0 15px rgba(212, 175, 55, 0.5)',
+        'jade-glow': '0 0 15px rgba(74, 144, 164, 0.5)',
+        'cinnabar-glow': '0 0 15px rgba(231, 76, 60, 0.5)',
+      },
+      animation: {
+        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+        'glow': 'glow 2s ease-in-out infinite alternate',
+      },
+      keyframes: {
+        glow: {
+          '0%': { boxShadow: '0 0 5px rgba(212, 175, 55, 0.3)' },
+          '100%': { boxShadow: '0 0 20px rgba(212, 175, 55, 0.8)' },
+        },
+      },
+    },
+  },
+  plugins: [],
+};
